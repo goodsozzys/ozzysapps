@@ -1,3 +1,5 @@
+---
+---
 # Ozzy's Apps
 
 Welcome to **Ozzy's Apps** — an independent collection of friendly, casual, and educative apps and games designed for everyday enjoyment and learning.
